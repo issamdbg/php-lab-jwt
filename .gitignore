@@ -1,0 +1,10 @@
+# Runtime state (dynamic flag, JWT secret, sessions) is never committed
+/storage/*
+!/storage/.gitkeep
+
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/

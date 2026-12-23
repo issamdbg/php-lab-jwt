@@ -1,0 +1,10 @@
+.git
+.github
+storage/*
+!storage/.gitkeep
+__pycache__
+*.pyc
+*.pyo
+.DS_Store
+.vscode
+.idea

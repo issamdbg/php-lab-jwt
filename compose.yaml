@@ -1,0 +1,13 @@
+# Aegis Lab 05 - JWT alg:none Bypass
+# Bound to 127.0.0.1 only. Never publish this lab on 0.0.0.0 or a public host.
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8085:8085"
+    volumes:
+      - lab-storage:/app/storage
+    restart: unless-stopped
+
+volumes:
+  lab-storage:
